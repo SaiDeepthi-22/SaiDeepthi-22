@@ -19,7 +19,7 @@
 - Published **[MoodChef](https://www.ijprems.com/research-paper/moodchefmood-based-smart-recipe--recommender-with-cooking-assistance)** — AI-powered mood-based recipe recommendation system in **IJPREMS (2025)**
 - **AI Annotation Specialist Intern @ Tao Digitals** *(Hyderabad)*- AI data annotation and labeling work
 - **Ex-AI Intern @ SmaranAI** — Built LLM-powered educational pipelines, prompt workflows, image annotation & AI content at scale
-- Built **CourseAI**, a full-stack GenAI app that generates personalized courses from any topic, and runs on Mistral, Groq, Gemini or a local Ollama model
+- Built **AI Course Generator For Topic**, a full-stack GenAI app that generates personalized courses from any topic, and runs on Mistral, Groq, Gemini or a local Ollama model
 - Currently deep-diving into **Multi-Agent Systems**
 - Looking for roles in **AI Engineering · GenAI · Data Analytics · Prompt Engineering · Python Developer**
 
