@@ -17,9 +17,11 @@
 - **B.Tech (AI & ML)** — Final Year
 - Currently training in **Python Full Stack with AI** at **10000 Coders**
 - Published **[MoodChef](https://www.ijprems.com/research-paper/moodchefmood-based-smart-recipe--recommender-with-cooking-assistance)** — AI-powered mood-based recipe recommendation system in **IJPREMS (2025)**
-- **AI Annotation Specialist Intern @ Tao Digitals** *(Hyderabad)*- AI data annotation and labeling work
+- Extension paper **MoodChef+** (explainable AI with SHAP & LIME) **accepted at IDEA 2026**, Jio Institute (Springer LNNS)
+- Completed **AI Annotation Specialist Internship @ Tao Digitals** *(via Student Tribe, Hyderabad, Jun – Jul 2026)* — reviewing, categorizing, labeling and validating data against quality standards
 - **Ex-AI Intern @ SmaranAI** — Built LLM-powered educational pipelines, prompt workflows, image annotation & AI content at scale
 - Built **AI Course Generator For Topic**, a full-stack GenAI app that generates personalized courses from any topic, and runs on Mistral, Groq, Gemini or a local Ollama model
+- Built and deployed **AI Medical Report Assistant**, a report-grounded assistant with OCR, an LLM explanation layer, a chatbot, report comparison and PDF export
 - Currently deep-diving into **Multi-Agent Systems**
 - Looking for roles in **AI Engineering · GenAI · Data Analytics · Prompt Engineering · Python Developer**
 
@@ -60,18 +62,33 @@ A full-stack GenAI web app that turns any topic into a personalized course. Lear
 
 → [GitHub Repo](https://github.com/SaiDeepthi-22/ai-course-generator)
 
+### AI Medical Report Assistant
+
+A deployed Streamlit app that helps people understand their lab reports. Users upload a PDF, image or text report; the app extracts each test value, unit and reference range, flags values as Low / Normal / High using the report's own ranges, and explains the results in plain language. It never diagnoses or advises on medication.
+
+- **OCR + parsing:** pdfplumber and Tesseract feed a rule-based parser for test names, values, units and ranges
+- **Extracted facts vs AI text:** AI-generated explanations are clearly labelled and kept separate from the extracted values
+- **Report-grounded chatbot:** TF-IDF retrieval over the uploaded report with safety rules; says when information is not in the report
+- **Provider-agnostic LLM layer:** Gemini API or local Ollama, with retry and model fallback, plus an offline mode
+- **Compare, dashboard and PDF export:** compare two reports, track values over time, and download a summary with a medical disclaimer
+- **Secure by design:** salted PBKDF2 password hashing, per-user data isolation, automated test suite
+
+`Python` `Streamlit` `Gemini API` `Ollama` `Tesseract OCR` `RAG` `SQLite` `scikit-learn`
+
+→ [Live Demo](https://ai-medical-report-assistant-omrv.onrender.com/) &nbsp;|&nbsp; [GitHub Repo](https://github.com/SaiDeepthi-22/AI-medical-report-assistant)
+
 ### MoodChef — *AI-Powered Recipe Recommendation*
 
 An intelligent platform that maps user mood to personalised recipe suggestions. Built recommendation logic integrating mood classification with a curated recipe database.\
-**Published as a research paper in IJPREMS (2025).**
+**Published as a research paper in IJPREMS (2025).** Extension **MoodChef+** (SHAP/LIME explainability) accepted at **IDEA 2026**.
 
 `Python` `AI/ML` `Recommendation Logic` `SQLite`
 
-→ [View Paper](https://www.ijprems.com/research-paper/moodchefmood-based-smart-recipe--recommender-with-cooking-assistance) &nbsp;|&nbsp; [GitHub Repo](https://github.com/SaiDeepthi-22/MoodChef)
+→ [Live Demo](https://moodchef-mood-basedsmart-recipe.onrender.com) &nbsp;|&nbsp; [View Paper](https://www.ijprems.com/research-paper/moodchefmood-based-smart-recipe--recommender-with-cooking-assistance) &nbsp;|&nbsp; [GitHub Repo](https://github.com/SaiDeepthi-22/MoodChef)
 
-### AI-Based Medical Report Analyzer
+### AI-Based Medical Report Analyzer — *original version*
 
-An intelligent web app that analyzes clinical lab reports and delivers instant health insights — detecting abnormal parameters, calculating severity scores, and providing AI-powered recommendations.
+The first version of the medical report project: a Streamlit app that analyzes clinical lab reports and highlights abnormal parameters. It was later rebuilt into the AI Medical Report Assistant above.
 
 `Python` `Streamlit` `Pandas` `NumPy` `Matplotlib` `pdfplumber` `pytesseract`
 
@@ -81,9 +98,9 @@ An intelligent web app that analyzes clinical lab reports and delivers instant h
 
 ## Experience
 
-**AI Annotation Specialist Intern @ Tao Digitals** *(Hyderabad)*
+**AI Annotation Specialist Intern @ Tao Digitals** *(via Student Tribe, Hyderabad · Jun – Jul 2026)*
 
-- AI data annotation and labeling work
+- Reviewed, categorized, labeled and validated data against project quality standards
 
 **AI Intern @ SmaranAI** *(Jan – Apr 2026, Remote)*
 
