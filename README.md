@@ -17,7 +17,6 @@
 - **B.Tech (AI & ML)** — Final Year
 - Currently training in **Python Full Stack with AI** at **10000 Coders**
 - Published **[MoodChef](https://www.ijprems.com/research-paper/moodchefmood-based-smart-recipe--recommender-with-cooking-assistance)** — AI-powered mood-based recipe recommendation system in **IJPREMS (2025)**
-- Extension paper **MoodChef+** (explainable AI with SHAP & LIME) **accepted at IDEA 2026**, Jio Institute (Springer LNNS)
 - Completed **AI Annotation Specialist Internship @ Tao Digitals** *(via Student Tribe, Hyderabad, Jun – Jul 2026)* — reviewing, categorizing, labeling and validating data against quality standards
 - **Ex-AI Intern @ SmaranAI** — Built LLM-powered educational pipelines, prompt workflows, image annotation & AI content at scale
 - Built **AI Course Generator For Topic**, a full-stack GenAI app that generates personalized courses from any topic, and runs on Mistral, Groq, Gemini or a local Ollama model
