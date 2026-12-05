@@ -57,7 +57,7 @@ A full-stack GenAI web app that turns any topic into a personalized course. Lear
 - **Adaptive regeneration:** weak modules are rewritten using the learner's quiz score
 - **FastAPI** backend with JWT auth, SQLite and 7 SQLAlchemy tables; **React + Tailwind** frontend
 
-`Python` `FastAPI` `React` `Tailwind CSS` `SQLAlchemy` `Ollama` `Prompt Engineering` `LLM Applications`
+`Python` `FastAPI` `Tailwind CSS` `SQLAlchemy` `Ollama` `Prompt Engineering` `LLM Applications`
 
 → [GitHub Repo](https://github.com/SaiDeepthi-22/ai-course-generator)
 
