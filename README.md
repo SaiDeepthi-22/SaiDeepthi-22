@@ -47,7 +47,7 @@
 
 ## Featured Projects
 
-### CourseAI — *AI Course Generator*
+### CourseAI — *AI Course Generator For Topic*
 
 A full-stack GenAI web app that turns any topic into a personalized course. Learners pick a topic, difficulty level and available time, and the app generates a syllabus, lessons with real-world and code examples, quizzes and assignments, plus a context-aware AI tutor and progress tracking.
 
@@ -76,7 +76,7 @@ A deployed Streamlit app that helps people understand their lab reports. Users u
 
 → [Live Demo](https://ai-medical-report-assistant-omrv.onrender.com/) &nbsp;|&nbsp; [GitHub Repo](https://github.com/SaiDeepthi-22/AI-medical-report-assistant)
 
-### MoodChef — *AI-Powered Recipe Recommendation*
+### MoodChef — *AI-Powered Recipe Recommendation With Cooking Assistant*
 
 An intelligent platform that maps user mood to personalised recipe suggestions. Built recommendation logic integrating mood classification with a curated recipe database.\
 **Published as a research paper in IJPREMS (2025).** Extension **MoodChef+** (SHAP/LIME explainability) accepted at **IDEA 2026**.
