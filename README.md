@@ -47,7 +47,7 @@
 
 ## Featured Projects
 
-### CourseAI — *AI Course Generator For Topic*
+### AI Course Generator For Topic
 
 A full-stack GenAI web app that turns any topic into a personalized course. Learners pick a topic, difficulty level and available time, and the app generates a syllabus, lessons with real-world and code examples, quizzes and assignments, plus a context-aware AI tutor and progress tracking.
 
