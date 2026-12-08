@@ -76,7 +76,7 @@ A deployed Streamlit app that helps people understand their lab reports. Users u
 
 → [Live Demo](https://ai-medical-report-assistant-omrv.onrender.com/) &nbsp;|&nbsp; [GitHub Repo](https://github.com/SaiDeepthi-22/AI-medical-report-assistant)
 
-### MoodChef — *AI-Powered Recipe Recommendation With Cooking Assistant*
+### MoodChef — Mood-Based Smart Recipe Recommender With Cooking Assistance*
 
 An intelligent platform that maps user mood to personalised recipe suggestions. Built recommendation logic integrating mood classification with a curated recipe database.\
 **Published as a research paper in IJPREMS (2025).** Extension **MoodChef+** (SHAP/LIME explainability) accepted at **IDEA 2026**.
