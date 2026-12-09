@@ -85,7 +85,7 @@ An intelligent platform that maps user mood to personalised recipe suggestions. 
 
 → [Live Demo](https://moodchef-mood-basedsmart-recipe.onrender.com) &nbsp;|&nbsp; [View Paper](https://www.ijprems.com/research-paper/moodchefmood-based-smart-recipe--recommender-with-cooking-assistance) &nbsp;|&nbsp; [GitHub Repo](https://github.com/SaiDeepthi-22/MoodChef)
 
-### AI-Based Medical Report Analyzer — *original version*
+### AI-Based Medical Report Analyzer
 
 The first version of the medical report project: a Streamlit app that analyzes clinical lab reports and highlights abnormal parameters. It was later rebuilt into the AI Medical Report Assistant above.
 
