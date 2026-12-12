@@ -21,6 +21,7 @@
 - **Ex-AI Intern @ SmaranAI** — Built LLM-powered educational pipelines, prompt workflows, image annotation & AI content at scale
 - Built **AI Course Generator For Topic**, a full-stack GenAI app that generates personalized courses from any topic, and runs on Mistral, Groq, Gemini or a local Ollama model
 - Built and deployed **AI Medical Report Assistant**, a report-grounded assistant with OCR, an LLM explanation layer, a chatbot, report comparison and PDF export
+- Built **SecureBank**, a full-stack digital banking system with role-based customer and admin portals, using **Bolt AI**, React, TypeScript and Supabase
 - Currently deep-diving into **Multi-Agent Systems**
 - Looking for roles in **AI Engineering · GenAI · Data Analytics · Prompt Engineering · Python Developer**
 
@@ -29,23 +30,37 @@
 ## Tech Arsenal
 
 **Languages & Dev**
-`Python` `SQL` `JSON` `JavaScript` `Git` `GitHub`
+`Python` `SQL` `TypeScript` `JavaScript` `JSON` `Git` `GitHub`
 
 **AI / ML / GenAI**
 `Machine Learning` `Generative AI` `RAG` `Prompt Engineering` `LLM Applications` `Model Evaluation`
 
 **Full Stack & Backend**
-`FastAPI` `React` `Tailwind CSS` `SQLAlchemy` `REST APIs` `JWT Auth`
+`FastAPI` `React` `Tailwind CSS` `Supabase` `PostgreSQL` `SQLAlchemy` `REST APIs` `JWT Auth`
 
 **Data Analytics**
 `Pandas` `NumPy` `EDA` `Data Cleaning` `Data Visualization`
 
 **Tools & Platforms**
-`Streamlit` `ChromaDB` `Groq` `Ollama` `Mistral` `Jupyter Notebook` `Google Colab` `VS Code` `ChatGPT API` `Gemini` `Claude`
+`Streamlit` `ChromaDB` `Groq` `Ollama` `Mistral` `Bolt AI` `Jupyter Notebook` `Google Colab` `VS Code` `ChatGPT API` `Gemini` `Claude`
 
 ---
 
 ## Featured Projects
+
+### SecureBank — Banking Management System
+
+A full-stack online banking simulation with separate customer and admin portals. Customers can register, manage accounts, transfer money to saved beneficiaries, deposit, withdraw, view statements and track spending. Admins monitor customers and transactions and manage account status. Built with **Bolt AI** and then reviewed and refined by me. It is an educational simulation and never moves real money.
+
+- **Customer portal:** dashboard with spending, income vs expense and balance-trend charts, transaction history with search, filters, sorting, pagination and CSV export, account statements, beneficiary management, real-time notifications, and dark/light mode
+- **Admin portal:** dashboard with volume metrics, customer management (activate / freeze / close accounts), transaction monitoring with suspicious-pattern flags, audited reversals, and downloadable reports
+- **Safe money movement:** deposits, withdrawals and transfers run as server-side PostgreSQL functions with row locking (`FOR UPDATE`), so balances are validated on the server and transfers are atomic
+- **Secure by design:** Row Level Security on every table, bcrypt-hashed passwords via Supabase Auth, role-based routing re-checked in the database, and an append-only `audit_logs` table
+- **Database:** 6 related tables with foreign keys, indexes and `numeric(14,2)` money columns, plus Edge Functions for seeding and beneficiary account lookup
+
+`React` `TypeScript` `Tailwind CSS` `Supabase` `PostgreSQL` `Recharts` `Vite`
+
+→ [GitHub Repo](https://github.com/SaiDeepthi-22/Banking-Management-System)
 
 ### AI Course Generator For Topic
 
